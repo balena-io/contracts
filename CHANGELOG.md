@@ -5,6 +5,11 @@
 * Device: Add new contract for Stem x86 32bit [Trong Nghia Nguyen]
 * Qemu: Update qemu to v3.0.0+resin [Trong Nghia Nguyen]
 
+# v2.0.153
+## (2026-12-15)
+
+* hw.device-type: Add new public DT Forecr DSBOARD-ORNX Orin NX 16GB [Alexandru Costache]
+
 # v2.0.152
 ## (2026-11-17)
 

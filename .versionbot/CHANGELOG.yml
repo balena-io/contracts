@@ -1,4 +1,17 @@
 - commits:
+    - subject: "hw.device-type: Add new public DT Forecr DSBOARD-ORNX Orin NX 16GB"
+      hash: 7c342ea273693fbf8a52248739a31d2c7008638a
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+        Signed-off-by: Alexandru Costache <alexandru@balena.io>
+        signed-off-by: Alexandru Costache <alexandru@balena.io>
+      author: Alexandru Costache
+  version: 2.0.153
+  title: ""
+  date: 2026-12-15T13:49:56.484Z
+- commits:
     - subject: Mark revpi-connect-4 and revpi-connect-s as legacy
       hash: f88d15f5128228e7247c48d6bfcbf5ebbbb9c4b9
       body: |
