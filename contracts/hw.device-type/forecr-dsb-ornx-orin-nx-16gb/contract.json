@@ -1,0 +1,42 @@
+{
+  "slug": "forecr-dsb-ornx-orin-nx-16gb",
+  "version": "1",
+  "type": "hw.device-type",
+  "aliases": [],
+  "name": "Forecr DSBOARD-ORNX Orin NX 16GB",
+  "assets": {
+    "logo": {
+      "url": "./forecr-dsb-ornx-orin-nx-16gb.svg",
+      "name": "logo"
+    }
+  },
+  "data": {
+    "arch": "aarch64",
+    "family": "forecr-jetson",
+    "hdmi": true,
+    "led": false,
+    "connectivity": {
+      "bluetooth": false,
+      "wifi": false
+    },
+    "storage": {
+      "internal": true
+    },
+    "media": {
+      "defaultBoot": "internal",
+      "altBoot": ["usb_mass_storage"]
+    },
+    "is_private": false
+  },
+  "partials": {
+    "instructions": [
+        "For balenaOS versions v9.0.0 and newer, please ensure your device is running UEFI firmware version 39.2.0. Check and update the [firmware version](https://docs.balena.io/learn/develop/hardware/jetson-orin#provisioning-jetson-orin) before proceeding.",
+        "If you device is flashed with an UEFI firmware lower than 39.2.0, please refer to the [{{name}} legacy flashing](https://github.com/balena-os/jetson-flash?tab=readme-ov-file) guide."
+    ],
+    "bootDeviceExternal": [
+        "Insert a NVME drive in the carrier board and power up the {{name}}."
+    ],
+    "flashIndicator": ["power LED is off"],
+    "bootDevice": ["Connect a display or debug UART cable and power up the {{name}}. A progress bar should be displayed while the UEFI firmware is updated. IMPORTANT: Please do not interrupt this process by turning off power or rebooting the device. Do not ship any devices without ensuring the UEFI firmware has been updated during balenaOS provisioning. Once the firmware update completes, the {{name}} will reset automatically and no other steps are necessary "]
+  }
+}
